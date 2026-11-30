@@ -11,7 +11,7 @@
  "EU": {
   "items": {
    "electricity": {
-    "total": 702767304,
+    "total": 702772016,
     "pctChange": 5.62,
     "indexMonthly": [
      {
@@ -95,7 +95,7 @@
     ]
    },
    "solid": {
-    "total": 449361255,
+    "total": 449361228,
     "pctChange": 8.98,
     "indexMonthly": [
      {
@@ -137,7 +137,7 @@
     ]
    },
    "heat": {
-    "total": 222046221,
+    "total": 222046632,
     "pctChange": 2.54,
     "indexMonthly": [
      {
@@ -179,8 +179,8 @@
     ]
    }
   },
-  "total": 8988587237,
-  "dailyRate": 125605823,
+  "total": 8988592333,
+  "dailyRate": 125605835,
   "lastMonth": "2026-10",
   "laggingCountries": []
  },
@@ -4365,55 +4365,55 @@
    "items": {
     "electricity": {
      "weightPerMille": 40.63,
-     "monthlySpend": 909408085,
-     "total": -1265728342,
+     "monthlySpend": 909404699,
+     "total": -1265723630,
      "pctChange": -10.27,
      "monthly": [
       {
        "month": "2026-03",
        "index": 80.73,
-       "extra": -175240624
+       "extra": -175239971
       },
       {
        "month": "2026-04",
        "index": 76.21,
-       "extra": -216324736
+       "extra": -216323931
       },
       {
        "month": "2026-05",
        "index": 84.27,
-       "extra": -143090899
+       "extra": -143090366
       },
       {
        "month": "2026-06",
        "index": 85.35,
-       "extra": -133241967
+       "extra": -133241471
       },
       {
        "month": "2026-07",
        "index": 75.42,
-       "extra": -223500386
+       "extra": -223499554
       },
       {
        "month": "2026-08",
        "index": 79.89,
-       "extra": -182838370
+       "extra": -182837690
       },
       {
        "month": "2026-09",
        "index": 89.22,
-       "extra": -98067214
+       "extra": -98066849
       },
       {
        "month": "2026-10",
        "index": 89.73,
-       "extra": -93424146
+       "extra": -93423798
       }
      ]
     },
     "gas": {
      "weightPerMille": 0.41,
-     "monthlySpend": 9176897,
+     "monthlySpend": 9176863,
      "total": 0,
      "pctChange": 0.0,
      "monthly": [
@@ -4461,104 +4461,104 @@
     },
     "solid": {
      "weightPerMille": 1.03,
-     "monthlySpend": 23054155,
-     "total": 8045483,
+     "monthlySpend": 23054069,
+     "total": 8045456,
      "pctChange": 6.61,
      "monthly": [
       {
        "month": "2026-03",
        "index": 101.02,
-       "extra": 235917
+       "extra": 235916
       },
       {
        "month": "2026-04",
        "index": 101.5,
-       "extra": 345362
+       "extra": 345361
       },
       {
        "month": "2026-05",
        "index": 105.49,
-       "extra": 1264707
+       "extra": 1264703
       },
       {
        "month": "2026-06",
        "index": 105.49,
-       "extra": 1264707
+       "extra": 1264703
       },
       {
        "month": "2026-07",
        "index": 104.65,
-       "extra": 1072569
+       "extra": 1072565
       },
       {
        "month": "2026-08",
        "index": 104.65,
-       "extra": 1072569
+       "extra": 1072565
       },
       {
        "month": "2026-09",
        "index": 105.49,
-       "extra": 1264707
+       "extra": 1264703
       },
       {
        "month": "2026-10",
        "index": 106.61,
-       "extra": 1524945
+       "extra": 1524940
       }
      ]
     },
     "heat": {
      "weightPerMille": 12.1,
-     "monthlySpend": 270830367,
-     "total": -110782710,
+     "monthlySpend": 270829359,
+     "total": -110782299,
      "pctChange": -2.43,
      "monthly": [
       {
        "month": "2026-03",
        "index": 99.05,
-       "extra": -2562183
+       "extra": -2562174
       },
       {
        "month": "2026-04",
        "index": 96.47,
-       "extra": -9563792
+       "extra": -9563757
       },
       {
        "month": "2026-05",
        "index": 94.12,
-       "extra": -15931198
+       "extra": -15931139
       },
       {
        "month": "2026-06",
        "index": 92.56,
-       "extra": -20142311
+       "extra": -20142236
       },
       {
        "month": "2026-07",
        "index": 92.58,
-       "extra": -20091575
+       "extra": -20091500
       },
       {
        "month": "2026-08",
        "index": 92.58,
-       "extra": -20091575
+       "extra": -20091500
       },
       {
        "month": "2026-09",
        "index": 94.16,
-       "extra": -15829725
+       "extra": -15829667
       },
       {
        "month": "2026-10",
        "index": 97.57,
-       "extra": -6570351
+       "extra": -6570326
       }
      ]
     }
    },
-   "total": -1368465569,
+   "total": -1368460473,
    "lastMonth": "2026-10",
-   "dailyRate": -3176437,
+   "dailyRate": -3176425,
    "consumptionYear": 2025
   },
   "SI": {

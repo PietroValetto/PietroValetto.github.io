@@ -96,7 +96,7 @@
    "householdsYear": 2025,
    "population": 68882600,
    "populationYear": 2025,
-   "cars": 39957994,
+   "cars": 38772399,
    "carsYear": 2025,
    "name": "France"
   },
@@ -150,7 +150,7 @@
    "householdsYear": 2025,
    "population": 2890664,
    "populationYear": 2025,
-   "cars": 1816856,
+   "cars": 1827204,
    "carsYear": 2025,
    "name": "Lithuania"
   },
@@ -159,7 +159,7 @@
    "householdsYear": 2025,
    "population": 681973,
    "populationYear": 2025,
-   "cars": 461762,
+   "cars": 461794,
    "carsYear": 2025,
    "name": "Luxembourg"
   },
@@ -195,7 +195,7 @@
    "householdsYear": 2025,
    "population": 36497495,
    "populationYear": 2025,
-   "cars": 23233513,
+   "cars": 24356010,
    "carsYear": 2025,
    "name": "Poland"
   },
@@ -204,7 +204,7 @@
    "householdsYear": 2025,
    "population": 11387222,
    "populationYear": 2025,
-   "cars": 6410754,
+   "cars": 6335516,
    "carsYear": 2025,
    "name": "Portugal"
   },
@@ -249,7 +249,7 @@
    "householdsYear": 2025,
    "population": 451284558,
    "populationYear": 2025,
-   "cars": 263847868,
+   "cars": 263719912,
    "carsYear": 2025,
    "name": "European Union"
   }

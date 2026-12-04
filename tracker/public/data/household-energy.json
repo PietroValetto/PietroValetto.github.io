@@ -3557,7 +3557,7 @@
    "items": {
     "electricity": {
      "weightPerMille": 24.0,
-     "monthlySpend": 21389600,
+     "monthlySpend": 21453000,
      "total": 0,
      "pctChange": 0.0,
      "monthly": [
@@ -3605,7 +3605,7 @@
     },
     "gas": {
      "weightPerMille": 2.0,
-     "monthlySpend": 1782467,
+     "monthlySpend": 1787750,
      "total": 0,
      "pctChange": 0.0,
      "monthly": [

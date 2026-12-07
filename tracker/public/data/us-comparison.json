@@ -1,38 +1,38 @@
 {
  "stale": false,
  "brownUrl": "https://iranwarcost.watson.brown.edu/",
- "brownAsOf": "2026-12-04",
+ "brownAsOf": "2026-12-06",
  "euAsOf": "2026-11-30",
- "eurPerUsd": 0.92584,
- "fxDate": "2026-12-04",
+ "eurPerUsd": 0.92039,
+ "fxDate": "2026-12-07",
  "fxSource": "ECB euro reference rate",
  "us": {
-  "households": 131000797,
+  "households": 131000271,
   "fuels": {
    "petrol": {
-    "totalExtraCostUSD": 93388504171,
+    "totalExtraCostUSD": 93996277854,
     "totalSamePeriodUSD": 92186209290,
     "warStartPriceUSDPerGallon": 2.982,
-    "currentPriceUSDPerGallon": 3.496,
-    "pctChange": 17.24,
-    "increaseEURPerLitre": 0.1257,
+    "currentPriceUSDPerGallon": 3.48,
+    "pctChange": 16.7,
+    "increaseEURPerLitre": 0.1211,
     "litresPerHouseholdPerYear": 3939
    },
    "diesel": {
-    "totalExtraCostUSD": 78569398101,
+    "totalExtraCostUSD": 79241514557,
     "totalSamePeriodUSD": 77218377728,
     "warStartPriceUSDPerGallon": 3.67,
-    "currentPriceUSDPerGallon": 5.543,
-    "pctChange": 51.04,
-    "increaseEURPerLitre": 0.4581,
+    "currentPriceUSDPerGallon": 5.494,
+    "pctChange": 49.7,
+    "increaseEURPerLitre": 0.4435,
     "litresPerHouseholdPerYear": 1727
    }
   },
-  "totalExtraCostUSD": 171957902272,
+  "totalExtraCostUSD": 173237792411,
   "totalSamePeriodUSD": 169404587018,
-  "perHouseholdUSD": 1312.65,
+  "perHouseholdUSD": 1322.42,
   "perHouseholdSamePeriodUSD": 1293.16,
-  "perHouseholdSamePeriodEUR": 1197.26
+  "perHouseholdSamePeriodEUR": 1190.21
  },
  "eu": {
   "households": 203172200,

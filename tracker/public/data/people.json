@@ -1,14 +1,14 @@
 {
- "asOf": "2026-11-30",
+ "asOf": "2026-12-07",
  "tank": {
-  "petrol": 4.69,
-  "diesel": 16.01
+  "petrol": 5.96,
+  "diesel": 16.77
  },
  "carSinceWar": {
-  "petrol": 110,
-  "diesel": 196
+  "petrol": 111,
+  "diesel": 200
  },
- "truckSinceWar": 7150,
+ "truckSinceWar": 7309,
  "truckPerWeek": 181,
  "assumptions": {
   "carKmPerYear": 10000,

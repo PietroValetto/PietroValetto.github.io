@@ -1,157 +1,157 @@
 {
- "bulletinDate": "2026-12-07",
- "euAvg": 1.7542,
- "prevWeekAvg": 1.7454,
+ "bulletinDate": "2026-12-14",
+ "euAvg": 1.7374,
+ "prevWeekAvg": 1.7542,
  "countries": [
   {
    "code": "AT",
    "name": "Austria",
-   "price": 1.649,
-   "prevWeek": 1.531,
+   "price": 1.635,
+   "prevWeek": 1.649,
    "warStart": 1.509,
    "warStartFebAvg": 1.4885
   },
   {
    "code": "BE",
    "name": "Belgium",
-   "price": 1.6986,
-   "prevWeek": 1.6808,
+   "price": 1.7034,
+   "prevWeek": 1.6986,
    "warStart": 1.5037,
    "warStartFebAvg": 1.504
   },
   {
    "code": "BG",
    "name": "Bulgaria",
-   "price": 1.4273,
-   "prevWeek": 1.5895,
+   "price": 1.4115,
+   "prevWeek": 1.4273,
    "warStart": 1.218,
    "warStartFebAvg": 1.219
   },
   {
    "code": "CY",
    "name": "Cyprus",
-   "price": 1.5042,
-   "prevWeek": 1.5516,
+   "price": 1.4751,
+   "prevWeek": 1.5042,
    "warStart": 1.312,
    "warStartFebAvg": 1.3122
   },
   {
    "code": "CZ",
    "name": "Czechia",
-   "price": 1.5415,
-   "prevWeek": 1.5232,
+   "price": 1.5411,
+   "prevWeek": 1.5415,
    "warStart": 1.3718,
    "warStartFebAvg": 1.3691
   },
   {
    "code": "DE",
    "name": "Germany",
-   "price": 1.933,
-   "prevWeek": 1.927,
+   "price": 1.925,
+   "prevWeek": 1.933,
    "warStart": 1.824,
    "warStartFebAvg": 1.8093
   },
   {
    "code": "DK",
    "name": "Denmark",
-   "price": 2.0566,
-   "prevWeek": 2.3242,
+   "price": 2.0293,
+   "prevWeek": 2.0566,
    "warStart": 1.9382,
    "warStartFebAvg": 1.9184
   },
   {
    "code": "EE",
    "name": "Estonia",
-   "price": 1.682,
-   "prevWeek": 1.645,
+   "price": 1.636,
+   "prevWeek": 1.682,
    "warStart": 1.453,
    "warStartFebAvg": 1.4485
   },
   {
    "code": "ES",
    "name": "Spain",
-   "price": 1.4627,
-   "prevWeek": 1.4972,
+   "price": 1.4453,
+   "prevWeek": 1.4627,
    "warStart": 1.4712,
    "warStartFebAvg": 1.4618
   },
   {
    "code": "FI",
    "name": "Finland",
-   "price": 2.0614,
-   "prevWeek": 1.9673,
+   "price": 1.9143,
+   "prevWeek": 2.0614,
    "warStart": 1.7125,
    "warStartFebAvg": 1.8139
   },
   {
    "code": "FR",
    "name": "France",
-   "price": 1.9604,
-   "prevWeek": 1.9593,
+   "price": 1.9543,
+   "prevWeek": 1.9604,
    "warStart": 1.7103,
    "warStartFebAvg": 1.728
   },
   {
    "code": "GR",
    "name": "Greece",
-   "price": 1.881,
-   "prevWeek": 1.885,
+   "price": 1.882,
+   "prevWeek": 1.881,
    "warStart": 1.738,
    "warStartFebAvg": 1.7315
   },
   {
    "code": "HR",
    "name": "Croatia",
-   "price": 1.5735,
-   "prevWeek": 1.5852,
+   "price": 1.6032,
+   "prevWeek": 1.5735,
    "warStart": 1.471,
    "warStartFebAvg": 1.4615
   },
   {
    "code": "HU",
    "name": "Hungary",
-   "price": 1.5665,
-   "prevWeek": 1.5442,
+   "price": 1.5742,
+   "prevWeek": 1.5665,
    "warStart": 1.4617,
    "warStartFebAvg": 1.4709
   },
   {
    "code": "IE",
    "name": "Ireland",
-   "price": 1.772,
-   "prevWeek": 1.8274,
+   "price": 1.7299,
+   "prevWeek": 1.772,
    "warStart": 1.7386,
    "warStartFebAvg": 1.7375
   },
   {
    "code": "IT",
    "name": "Italy",
-   "price": 1.8953,
-   "prevWeek": 1.9276,
+   "price": 1.881,
+   "prevWeek": 1.8953,
    "warStart": 1.6546,
    "warStartFebAvg": 1.6473
   },
   {
    "code": "LT",
    "name": "Lithuania",
-   "price": 1.6513,
-   "prevWeek": 1.6841,
+   "price": 1.6689,
+   "prevWeek": 1.6513,
    "warStart": 1.4575,
    "warStartFebAvg": 1.446
   },
   {
    "code": "LU",
    "name": "Luxembourg",
-   "price": 1.604,
-   "prevWeek": 1.559,
+   "price": 1.591,
+   "prevWeek": 1.604,
    "warStart": 1.457,
    "warStartFebAvg": 1.451
   },
   {
    "code": "LV",
    "name": "Latvia",
-   "price": 1.6846,
-   "prevWeek": 1.6732,
+   "price": 1.655,
+   "prevWeek": 1.6846,
    "warStart": 1.5317,
    "warStartFebAvg": 1.5243
   },
@@ -166,56 +166,56 @@
   {
    "code": "NL",
    "name": "Netherlands",
-   "price": 2.138,
-   "prevWeek": 2.1037,
+   "price": 2.0815,
+   "prevWeek": 2.138,
    "warStart": 2.0615,
    "warStartFebAvg": 2.0386
   },
   {
    "code": "PL",
    "name": "Poland",
-   "price": 1.3279,
-   "prevWeek": 1.2757,
+   "price": 1.3032,
+   "prevWeek": 1.3279,
    "warStart": 1.3767,
    "warStartFebAvg": 1.3591
   },
   {
    "code": "PT",
    "name": "Portugal",
-   "price": 1.843,
-   "prevWeek": 1.823,
+   "price": 1.837,
+   "prevWeek": 1.843,
    "warStart": 1.686,
    "warStartFebAvg": 1.6772
   },
   {
    "code": "RO",
    "name": "Romania",
-   "price": 1.6722,
-   "prevWeek": 1.6742,
+   "price": 1.6723,
+   "prevWeek": 1.6722,
    "warStart": 1.546,
    "warStartFebAvg": 1.5338
   },
   {
    "code": "SE",
    "name": "Sweden",
-   "price": 1.6242,
-   "prevWeek": 1.3243,
+   "price": 1.6132,
+   "prevWeek": 1.6242,
    "warStart": 1.4335,
    "warStartFebAvg": 1.4158
   },
   {
    "code": "SI",
    "name": "Slovenia",
-   "price": 1.409,
-   "prevWeek": 1.4346,
+   "price": 1.4124,
+   "prevWeek": 1.409,
    "warStart": 1.4197,
    "warStartFebAvg": 1.4094
   },
   {
    "code": "SK",
    "name": "Slovakia",
-   "price": 1.533,
-   "prevWeek": 1.535,
+   "price": 1.542,
+   "prevWeek": 1.533,
    "warStart": 1.474,
    "warStartFebAvg": 1.4737
   }

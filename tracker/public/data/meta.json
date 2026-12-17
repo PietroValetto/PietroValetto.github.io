@@ -1,45 +1,45 @@
 {
- "builtAt": "2026-12-15T04:13:35.550713+00:00",
- "latestBulletin": "2026-12-07",
- "bulletinWeeks": 49,
+ "builtAt": "2026-12-17T14:44:21.546638+00:00",
+ "latestBulletin": "2026-12-14",
+ "bulletinWeeks": 50,
  "sensitivity": {
   "petrol": {
-   "lastBulletin": 17630517071,
-   "excluding2022Seasonality": 19772193216,
-   "euDirectFormula": 16457398481
+   "lastBulletin": 17889575916,
+   "excluding2022Seasonality": 20009985071,
+   "euDirectFormula": 16678802329
   },
   "diesel": {
-   "lastBulletin": 70049623581,
-   "excluding2022Seasonality": 79415032207,
-   "euDirectFormula": 69457906207
+   "lastBulletin": 71421398373,
+   "excluding2022Seasonality": 80869800374,
+   "euDirectFormula": 70821664636
   },
   "heating": {
-   "lastBulletin": 14594712986,
-   "excluding2022Seasonality": 16500428946,
-   "euDirectFormula": 14965149913
+   "lastBulletin": 15027792161,
+   "excluding2022Seasonality": 16958694064,
+   "euDirectFormula": 15447453696
   }
  },
  "crossCheckFlatBaseline": {
   "petrol": {
-   "pretaxPremium": 23349688069,
-   "upstream": 15134684146,
+   "pretaxPremium": 23732851373,
+   "upstream": 15477348781,
    "pretaxPremiumToTE": 18564194989,
    "upstreamToTE": 11493486680,
-   "downstream": 8215003923,
+   "downstream": 8255502592,
    "downstreamToTE": 7070708309,
    "comparisonEnd": "2026-10-12"
   },
   "diesel": {
-   "pretaxPremium": 77259656545,
-   "upstream": 39337181315,
+   "pretaxPremium": 78896343952,
+   "upstream": 40201122942,
    "pretaxPremiumToTE": 58612870006,
    "upstreamToTE": 29725561132,
-   "downstream": 37922475230,
+   "downstream": 38695221010,
    "downstreamToTE": 28887308874,
    "comparisonEnd": "2026-10-12"
   }
  },
- "latestBrentDay": "2026-12-08",
+ "latestBrentDay": "2026-12-15",
  "brentWeeklyEUR": {
   "2026-01-05": 53.02,
   "2026-01-12": 54.29,
@@ -89,7 +89,8 @@
   "2026-11-16": 83.96,
   "2026-11-23": 84.72,
   "2026-11-30": 88.65,
-  "2026-12-07": 90.62
+  "2026-12-07": 90.62,
+  "2026-12-14": 84.29
  },
  "litresPerTonne": {
   "petrol": 1342.0,

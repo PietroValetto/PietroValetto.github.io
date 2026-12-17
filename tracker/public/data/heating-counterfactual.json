@@ -1,5 +1,5 @@
 {
- "endDate": "2026-12-07",
+ "endDate": "2026-12-14",
  "series": {
   "EU": [
    {
@@ -1416,6 +1416,41 @@
     "date": "2026-12-07",
     "price": 1.0353,
     "priceFebAvg": 1.0225
+   },
+   {
+    "date": "2026-12-08",
+    "price": 1.0358,
+    "priceFebAvg": 1.0231
+   },
+   {
+    "date": "2026-12-09",
+    "price": 1.0364,
+    "priceFebAvg": 1.0236
+   },
+   {
+    "date": "2026-12-10",
+    "price": 1.037,
+    "priceFebAvg": 1.0242
+   },
+   {
+    "date": "2026-12-11",
+    "price": 1.0375,
+    "priceFebAvg": 1.0247
+   },
+   {
+    "date": "2026-12-12",
+    "price": 1.0381,
+    "priceFebAvg": 1.0253
+   },
+   {
+    "date": "2026-12-13",
+    "price": 1.0386,
+    "priceFebAvg": 1.0258
+   },
+   {
+    "date": "2026-12-14",
+    "price": 1.0392,
+    "priceFebAvg": 1.0264
    }
   ],
   "AT": [
@@ -2833,6 +2868,41 @@
     "date": "2026-12-07",
     "price": 1.1053,
     "priceFebAvg": 1.0894
+   },
+   {
+    "date": "2026-12-08",
+    "price": 1.1059,
+    "priceFebAvg": 1.09
+   },
+   {
+    "date": "2026-12-09",
+    "price": 1.1065,
+    "priceFebAvg": 1.0905
+   },
+   {
+    "date": "2026-12-10",
+    "price": 1.107,
+    "priceFebAvg": 1.0911
+   },
+   {
+    "date": "2026-12-11",
+    "price": 1.1076,
+    "priceFebAvg": 1.0916
+   },
+   {
+    "date": "2026-12-12",
+    "price": 1.1081,
+    "priceFebAvg": 1.0922
+   },
+   {
+    "date": "2026-12-13",
+    "price": 1.1087,
+    "priceFebAvg": 1.0927
+   },
+   {
+    "date": "2026-12-14",
+    "price": 1.1093,
+    "priceFebAvg": 1.0933
    }
   ],
   "BE": [
@@ -4250,6 +4320,41 @@
     "date": "2026-12-07",
     "price": 0.8189,
     "priceFebAvg": 0.792
+   },
+   {
+    "date": "2026-12-08",
+    "price": 0.8195,
+    "priceFebAvg": 0.7925
+   },
+   {
+    "date": "2026-12-09",
+    "price": 0.82,
+    "priceFebAvg": 0.7931
+   },
+   {
+    "date": "2026-12-10",
+    "price": 0.8206,
+    "priceFebAvg": 0.7936
+   },
+   {
+    "date": "2026-12-11",
+    "price": 0.8212,
+    "priceFebAvg": 0.7941
+   },
+   {
+    "date": "2026-12-12",
+    "price": 0.8217,
+    "priceFebAvg": 0.7947
+   },
+   {
+    "date": "2026-12-13",
+    "price": 0.8223,
+    "priceFebAvg": 0.7952
+   },
+   {
+    "date": "2026-12-14",
+    "price": 0.8228,
+    "priceFebAvg": 0.7957
    }
   ],
   "CY": [
@@ -5667,6 +5772,41 @@
     "date": "2026-12-07",
     "price": 0.9556,
     "priceFebAvg": 0.9473
+   },
+   {
+    "date": "2026-12-08",
+    "price": 0.9562,
+    "priceFebAvg": 0.9479
+   },
+   {
+    "date": "2026-12-09",
+    "price": 0.9569,
+    "priceFebAvg": 0.9485
+   },
+   {
+    "date": "2026-12-10",
+    "price": 0.9575,
+    "priceFebAvg": 0.9491
+   },
+   {
+    "date": "2026-12-11",
+    "price": 0.9581,
+    "priceFebAvg": 0.9497
+   },
+   {
+    "date": "2026-12-12",
+    "price": 0.9587,
+    "priceFebAvg": 0.9503
+   },
+   {
+    "date": "2026-12-13",
+    "price": 0.9593,
+    "priceFebAvg": 0.9509
+   },
+   {
+    "date": "2026-12-14",
+    "price": 0.9599,
+    "priceFebAvg": 0.9515
    }
   ],
   "CZ": [
@@ -7084,6 +7224,41 @@
     "date": "2026-12-07",
     "price": 0.8335,
     "priceFebAvg": 0.8353
+   },
+   {
+    "date": "2026-12-08",
+    "price": 0.834,
+    "priceFebAvg": 0.8358
+   },
+   {
+    "date": "2026-12-09",
+    "price": 0.8345,
+    "priceFebAvg": 0.8363
+   },
+   {
+    "date": "2026-12-10",
+    "price": 0.835,
+    "priceFebAvg": 0.8368
+   },
+   {
+    "date": "2026-12-11",
+    "price": 0.8355,
+    "priceFebAvg": 0.8373
+   },
+   {
+    "date": "2026-12-12",
+    "price": 0.836,
+    "priceFebAvg": 0.8378
+   },
+   {
+    "date": "2026-12-13",
+    "price": 0.8365,
+    "priceFebAvg": 0.8384
+   },
+   {
+    "date": "2026-12-14",
+    "price": 0.837,
+    "priceFebAvg": 0.8389
    }
   ],
   "DE": [
@@ -8501,6 +8676,41 @@
     "date": "2026-12-07",
     "price": 0.9636,
     "priceFebAvg": 0.955
+   },
+   {
+    "date": "2026-12-08",
+    "price": 0.9641,
+    "priceFebAvg": 0.9555
+   },
+   {
+    "date": "2026-12-09",
+    "price": 0.9645,
+    "priceFebAvg": 0.956
+   },
+   {
+    "date": "2026-12-10",
+    "price": 0.965,
+    "priceFebAvg": 0.9565
+   },
+   {
+    "date": "2026-12-11",
+    "price": 0.9655,
+    "priceFebAvg": 0.9569
+   },
+   {
+    "date": "2026-12-12",
+    "price": 0.966,
+    "priceFebAvg": 0.9574
+   },
+   {
+    "date": "2026-12-13",
+    "price": 0.9665,
+    "priceFebAvg": 0.9579
+   },
+   {
+    "date": "2026-12-14",
+    "price": 0.967,
+    "priceFebAvg": 0.9584
    }
   ],
   "DK": [
@@ -9918,6 +10128,41 @@
     "date": "2026-12-07",
     "price": 1.7833,
     "priceFebAvg": 1.7548
+   },
+   {
+    "date": "2026-12-08",
+    "price": 1.7841,
+    "priceFebAvg": 1.7556
+   },
+   {
+    "date": "2026-12-09",
+    "price": 1.7849,
+    "priceFebAvg": 1.7564
+   },
+   {
+    "date": "2026-12-10",
+    "price": 1.7857,
+    "priceFebAvg": 1.7571
+   },
+   {
+    "date": "2026-12-11",
+    "price": 1.7865,
+    "priceFebAvg": 1.7579
+   },
+   {
+    "date": "2026-12-12",
+    "price": 1.7873,
+    "priceFebAvg": 1.7587
+   },
+   {
+    "date": "2026-12-13",
+    "price": 1.7881,
+    "priceFebAvg": 1.7595
+   },
+   {
+    "date": "2026-12-14",
+    "price": 1.7889,
+    "priceFebAvg": 1.7603
    }
   ],
   "EE": [
@@ -11335,6 +11580,41 @@
     "date": "2026-12-07",
     "price": 1.0388,
     "priceFebAvg": 1.0328
+   },
+   {
+    "date": "2026-12-08",
+    "price": 1.0395,
+    "priceFebAvg": 1.0335
+   },
+   {
+    "date": "2026-12-09",
+    "price": 1.0402,
+    "priceFebAvg": 1.0341
+   },
+   {
+    "date": "2026-12-10",
+    "price": 1.0409,
+    "priceFebAvg": 1.0348
+   },
+   {
+    "date": "2026-12-11",
+    "price": 1.0415,
+    "priceFebAvg": 1.0355
+   },
+   {
+    "date": "2026-12-12",
+    "price": 1.0422,
+    "priceFebAvg": 1.0361
+   },
+   {
+    "date": "2026-12-13",
+    "price": 1.0429,
+    "priceFebAvg": 1.0368
+   },
+   {
+    "date": "2026-12-14",
+    "price": 1.0435,
+    "priceFebAvg": 1.0375
    }
   ],
   "ES": [
@@ -12752,6 +13032,41 @@
     "date": "2026-12-07",
     "price": 0.9181,
     "priceFebAvg": 0.9073
+   },
+   {
+    "date": "2026-12-08",
+    "price": 0.9187,
+    "priceFebAvg": 0.9078
+   },
+   {
+    "date": "2026-12-09",
+    "price": 0.9192,
+    "priceFebAvg": 0.9084
+   },
+   {
+    "date": "2026-12-10",
+    "price": 0.9198,
+    "priceFebAvg": 0.9089
+   },
+   {
+    "date": "2026-12-11",
+    "price": 0.9203,
+    "priceFebAvg": 0.9095
+   },
+   {
+    "date": "2026-12-12",
+    "price": 0.9209,
+    "priceFebAvg": 0.91
+   },
+   {
+    "date": "2026-12-13",
+    "price": 0.9215,
+    "priceFebAvg": 0.9106
+   },
+   {
+    "date": "2026-12-14",
+    "price": 0.922,
+    "priceFebAvg": 0.9111
    }
   ],
   "FI": [
@@ -14169,6 +14484,41 @@
     "date": "2026-12-07",
     "price": 1.3365,
     "priceFebAvg": 1.3133
+   },
+   {
+    "date": "2026-12-08",
+    "price": 1.3372,
+    "priceFebAvg": 1.314
+   },
+   {
+    "date": "2026-12-09",
+    "price": 1.3379,
+    "priceFebAvg": 1.3146
+   },
+   {
+    "date": "2026-12-10",
+    "price": 1.3386,
+    "priceFebAvg": 1.3153
+   },
+   {
+    "date": "2026-12-11",
+    "price": 1.3392,
+    "priceFebAvg": 1.3159
+   },
+   {
+    "date": "2026-12-12",
+    "price": 1.3399,
+    "priceFebAvg": 1.3166
+   },
+   {
+    "date": "2026-12-13",
+    "price": 1.3406,
+    "priceFebAvg": 1.3172
+   },
+   {
+    "date": "2026-12-14",
+    "price": 1.3412,
+    "priceFebAvg": 1.3179
    }
   ],
   "FR": [
@@ -15586,6 +15936,41 @@
     "date": "2026-12-07",
     "price": 1.2119,
     "priceFebAvg": 1.201
+   },
+   {
+    "date": "2026-12-08",
+    "price": 1.2126,
+    "priceFebAvg": 1.2018
+   },
+   {
+    "date": "2026-12-09",
+    "price": 1.2133,
+    "priceFebAvg": 1.2025
+   },
+   {
+    "date": "2026-12-10",
+    "price": 1.214,
+    "priceFebAvg": 1.2032
+   },
+   {
+    "date": "2026-12-11",
+    "price": 1.2147,
+    "priceFebAvg": 1.2039
+   },
+   {
+    "date": "2026-12-12",
+    "price": 1.2155,
+    "priceFebAvg": 1.2046
+   },
+   {
+    "date": "2026-12-13",
+    "price": 1.2162,
+    "priceFebAvg": 1.2053
+   },
+   {
+    "date": "2026-12-14",
+    "price": 1.2169,
+    "priceFebAvg": 1.206
    }
   ],
   "GR": [
@@ -17003,6 +17388,41 @@
     "date": "2026-12-07",
     "price": 1.1654,
     "priceFebAvg": 1.1601
+   },
+   {
+    "date": "2026-12-08",
+    "price": 1.1659,
+    "priceFebAvg": 1.1607
+   },
+   {
+    "date": "2026-12-09",
+    "price": 1.1665,
+    "priceFebAvg": 1.1612
+   },
+   {
+    "date": "2026-12-10",
+    "price": 1.167,
+    "priceFebAvg": 1.1617
+   },
+   {
+    "date": "2026-12-11",
+    "price": 1.1676,
+    "priceFebAvg": 1.1623
+   },
+   {
+    "date": "2026-12-12",
+    "price": 1.1681,
+    "priceFebAvg": 1.1628
+   },
+   {
+    "date": "2026-12-13",
+    "price": 1.1687,
+    "priceFebAvg": 1.1634
+   },
+   {
+    "date": "2026-12-14",
+    "price": 1.1692,
+    "priceFebAvg": 1.1639
    }
   ],
   "HR": [
@@ -18420,6 +18840,41 @@
     "date": "2026-12-07",
     "price": 0.8965,
     "priceFebAvg": 0.8839
+   },
+   {
+    "date": "2026-12-08",
+    "price": 0.8971,
+    "priceFebAvg": 0.8845
+   },
+   {
+    "date": "2026-12-09",
+    "price": 0.8977,
+    "priceFebAvg": 0.885
+   },
+   {
+    "date": "2026-12-10",
+    "price": 0.8982,
+    "priceFebAvg": 0.8856
+   },
+   {
+    "date": "2026-12-11",
+    "price": 0.8988,
+    "priceFebAvg": 0.8861
+   },
+   {
+    "date": "2026-12-12",
+    "price": 0.8993,
+    "priceFebAvg": 0.8867
+   },
+   {
+    "date": "2026-12-13",
+    "price": 0.8999,
+    "priceFebAvg": 0.8872
+   },
+   {
+    "date": "2026-12-14",
+    "price": 0.9005,
+    "priceFebAvg": 0.8878
    }
   ],
   "HU": [
@@ -19837,6 +20292,41 @@
     "date": "2026-12-07",
     "price": 1.5287,
     "priceFebAvg": 1.5262
+   },
+   {
+    "date": "2026-12-08",
+    "price": 1.5293,
+    "priceFebAvg": 1.5269
+   },
+   {
+    "date": "2026-12-09",
+    "price": 1.53,
+    "priceFebAvg": 1.5276
+   },
+   {
+    "date": "2026-12-10",
+    "price": 1.5307,
+    "priceFebAvg": 1.5282
+   },
+   {
+    "date": "2026-12-11",
+    "price": 1.5314,
+    "priceFebAvg": 1.5289
+   },
+   {
+    "date": "2026-12-12",
+    "price": 1.5321,
+    "priceFebAvg": 1.5296
+   },
+   {
+    "date": "2026-12-13",
+    "price": 1.5327,
+    "priceFebAvg": 1.5303
+   },
+   {
+    "date": "2026-12-14",
+    "price": 1.5334,
+    "priceFebAvg": 1.531
    }
   ],
   "IE": [
@@ -21254,6 +21744,41 @@
     "date": "2026-12-07",
     "price": 0.9704,
     "priceFebAvg": 0.9578
+   },
+   {
+    "date": "2026-12-08",
+    "price": 0.9709,
+    "priceFebAvg": 0.9583
+   },
+   {
+    "date": "2026-12-09",
+    "price": 0.9715,
+    "priceFebAvg": 0.9588
+   },
+   {
+    "date": "2026-12-10",
+    "price": 0.972,
+    "priceFebAvg": 0.9593
+   },
+   {
+    "date": "2026-12-11",
+    "price": 0.9725,
+    "priceFebAvg": 0.9598
+   },
+   {
+    "date": "2026-12-12",
+    "price": 0.973,
+    "priceFebAvg": 0.9603
+   },
+   {
+    "date": "2026-12-13",
+    "price": 0.9736,
+    "priceFebAvg": 0.9608
+   },
+   {
+    "date": "2026-12-14",
+    "price": 0.9741,
+    "priceFebAvg": 0.9613
    }
   ],
   "IT": [
@@ -22671,6 +23196,41 @@
     "date": "2026-12-07",
     "price": 1.4112,
     "priceFebAvg": 1.4013
+   },
+   {
+    "date": "2026-12-08",
+    "price": 1.4118,
+    "priceFebAvg": 1.4019
+   },
+   {
+    "date": "2026-12-09",
+    "price": 1.4125,
+    "priceFebAvg": 1.4025
+   },
+   {
+    "date": "2026-12-10",
+    "price": 1.4131,
+    "priceFebAvg": 1.4032
+   },
+   {
+    "date": "2026-12-11",
+    "price": 1.4137,
+    "priceFebAvg": 1.4038
+   },
+   {
+    "date": "2026-12-12",
+    "price": 1.4144,
+    "priceFebAvg": 1.4044
+   },
+   {
+    "date": "2026-12-13",
+    "price": 1.415,
+    "priceFebAvg": 1.405
+   },
+   {
+    "date": "2026-12-14",
+    "price": 1.4157,
+    "priceFebAvg": 1.4057
    }
   ],
   "LT": [
@@ -24088,6 +24648,41 @@
     "date": "2026-12-07",
     "price": 0.9238,
     "priceFebAvg": 0.9077
+   },
+   {
+    "date": "2026-12-08",
+    "price": 0.9244,
+    "priceFebAvg": 0.9083
+   },
+   {
+    "date": "2026-12-09",
+    "price": 0.9249,
+    "priceFebAvg": 0.9088
+   },
+   {
+    "date": "2026-12-10",
+    "price": 0.9255,
+    "priceFebAvg": 0.9093
+   },
+   {
+    "date": "2026-12-11",
+    "price": 0.926,
+    "priceFebAvg": 0.9098
+   },
+   {
+    "date": "2026-12-12",
+    "price": 0.9265,
+    "priceFebAvg": 0.9104
+   },
+   {
+    "date": "2026-12-13",
+    "price": 0.9271,
+    "priceFebAvg": 0.9109
+   },
+   {
+    "date": "2026-12-14",
+    "price": 0.9276,
+    "priceFebAvg": 0.9114
    }
   ],
   "LU": [
@@ -25505,6 +26100,41 @@
     "date": "2026-12-07",
     "price": 0.9076,
     "priceFebAvg": 0.8776
+   },
+   {
+    "date": "2026-12-08",
+    "price": 0.9081,
+    "priceFebAvg": 0.8781
+   },
+   {
+    "date": "2026-12-09",
+    "price": 0.9087,
+    "priceFebAvg": 0.8786
+   },
+   {
+    "date": "2026-12-10",
+    "price": 0.9093,
+    "priceFebAvg": 0.8792
+   },
+   {
+    "date": "2026-12-11",
+    "price": 0.9098,
+    "priceFebAvg": 0.8797
+   },
+   {
+    "date": "2026-12-12",
+    "price": 0.9104,
+    "priceFebAvg": 0.8803
+   },
+   {
+    "date": "2026-12-13",
+    "price": 0.911,
+    "priceFebAvg": 0.8808
+   },
+   {
+    "date": "2026-12-14",
+    "price": 0.9115,
+    "priceFebAvg": 0.8814
    }
   ],
   "LV": [
@@ -26922,6 +27552,41 @@
     "date": "2026-12-07",
     "price": 1.1335,
     "priceFebAvg": 1.1251
+   },
+   {
+    "date": "2026-12-08",
+    "price": 1.1342,
+    "priceFebAvg": 1.1257
+   },
+   {
+    "date": "2026-12-09",
+    "price": 1.1348,
+    "priceFebAvg": 1.1263
+   },
+   {
+    "date": "2026-12-10",
+    "price": 1.1354,
+    "priceFebAvg": 1.1269
+   },
+   {
+    "date": "2026-12-11",
+    "price": 1.136,
+    "priceFebAvg": 1.1275
+   },
+   {
+    "date": "2026-12-12",
+    "price": 1.1366,
+    "priceFebAvg": 1.1282
+   },
+   {
+    "date": "2026-12-13",
+    "price": 1.1373,
+    "priceFebAvg": 1.1288
+   },
+   {
+    "date": "2026-12-14",
+    "price": 1.1379,
+    "priceFebAvg": 1.1294
    }
   ],
   "MT": [
@@ -28337,6 +29002,41 @@
    },
    {
     "date": "2026-12-07",
+    "price": 1.0,
+    "priceFebAvg": 1.0
+   },
+   {
+    "date": "2026-12-08",
+    "price": 1.0,
+    "priceFebAvg": 1.0
+   },
+   {
+    "date": "2026-12-09",
+    "price": 1.0,
+    "priceFebAvg": 1.0
+   },
+   {
+    "date": "2026-12-10",
+    "price": 1.0,
+    "priceFebAvg": 1.0
+   },
+   {
+    "date": "2026-12-11",
+    "price": 1.0,
+    "priceFebAvg": 1.0
+   },
+   {
+    "date": "2026-12-12",
+    "price": 1.0,
+    "priceFebAvg": 1.0
+   },
+   {
+    "date": "2026-12-13",
+    "price": 1.0,
+    "priceFebAvg": 1.0
+   },
+   {
+    "date": "2026-12-14",
     "price": 1.0,
     "priceFebAvg": 1.0
    }
@@ -29756,6 +30456,41 @@
     "date": "2026-12-07",
     "price": 1.0263,
     "priceFebAvg": 1.0092
+   },
+   {
+    "date": "2026-12-08",
+    "price": 1.027,
+    "priceFebAvg": 1.0098
+   },
+   {
+    "date": "2026-12-09",
+    "price": 1.0277,
+    "priceFebAvg": 1.0104
+   },
+   {
+    "date": "2026-12-10",
+    "price": 1.0283,
+    "priceFebAvg": 1.0111
+   },
+   {
+    "date": "2026-12-11",
+    "price": 1.029,
+    "priceFebAvg": 1.0117
+   },
+   {
+    "date": "2026-12-12",
+    "price": 1.0296,
+    "priceFebAvg": 1.0124
+   },
+   {
+    "date": "2026-12-13",
+    "price": 1.0303,
+    "priceFebAvg": 1.013
+   },
+   {
+    "date": "2026-12-14",
+    "price": 1.031,
+    "priceFebAvg": 1.0137
    }
   ],
   "PT": [
@@ -31173,6 +31908,41 @@
     "date": "2026-12-07",
     "price": 1.5374,
     "priceFebAvg": 1.5328
+   },
+   {
+    "date": "2026-12-08",
+    "price": 1.538,
+    "priceFebAvg": 1.5335
+   },
+   {
+    "date": "2026-12-09",
+    "price": 1.5386,
+    "priceFebAvg": 1.5341
+   },
+   {
+    "date": "2026-12-10",
+    "price": 1.5393,
+    "priceFebAvg": 1.5347
+   },
+   {
+    "date": "2026-12-11",
+    "price": 1.5399,
+    "priceFebAvg": 1.5354
+   },
+   {
+    "date": "2026-12-12",
+    "price": 1.5405,
+    "priceFebAvg": 1.536
+   },
+   {
+    "date": "2026-12-13",
+    "price": 1.5412,
+    "priceFebAvg": 1.5366
+   },
+   {
+    "date": "2026-12-14",
+    "price": 1.5418,
+    "priceFebAvg": 1.5372
    }
   ],
   "RO": [
@@ -32590,6 +33360,41 @@
     "date": "2026-12-07",
     "price": 0.8701,
     "priceFebAvg": 0.8449
+   },
+   {
+    "date": "2026-12-08",
+    "price": 0.8707,
+    "priceFebAvg": 0.8455
+   },
+   {
+    "date": "2026-12-09",
+    "price": 0.8713,
+    "priceFebAvg": 0.8461
+   },
+   {
+    "date": "2026-12-10",
+    "price": 0.8718,
+    "priceFebAvg": 0.8467
+   },
+   {
+    "date": "2026-12-11",
+    "price": 0.8724,
+    "priceFebAvg": 0.8472
+   },
+   {
+    "date": "2026-12-12",
+    "price": 0.873,
+    "priceFebAvg": 0.8478
+   },
+   {
+    "date": "2026-12-13",
+    "price": 0.8736,
+    "priceFebAvg": 0.8484
+   },
+   {
+    "date": "2026-12-14",
+    "price": 0.8742,
+    "priceFebAvg": 0.8489
    }
   ],
   "SE": [
@@ -34007,6 +34812,41 @@
     "date": "2026-12-07",
     "price": 1.2175,
     "priceFebAvg": 1.1961
+   },
+   {
+    "date": "2026-12-08",
+    "price": 1.2181,
+    "priceFebAvg": 1.1966
+   },
+   {
+    "date": "2026-12-09",
+    "price": 1.2186,
+    "priceFebAvg": 1.1972
+   },
+   {
+    "date": "2026-12-10",
+    "price": 1.2192,
+    "priceFebAvg": 1.1977
+   },
+   {
+    "date": "2026-12-11",
+    "price": 1.2198,
+    "priceFebAvg": 1.1982
+   },
+   {
+    "date": "2026-12-12",
+    "price": 1.2203,
+    "priceFebAvg": 1.1987
+   },
+   {
+    "date": "2026-12-13",
+    "price": 1.2209,
+    "priceFebAvg": 1.1992
+   },
+   {
+    "date": "2026-12-14",
+    "price": 1.2214,
+    "priceFebAvg": 1.1997
    }
   ],
   "SI": [
@@ -35424,6 +36264,41 @@
     "date": "2026-12-07",
     "price": 1.1149,
     "priceFebAvg": 1.0971
+   },
+   {
+    "date": "2026-12-08",
+    "price": 1.1154,
+    "priceFebAvg": 1.0976
+   },
+   {
+    "date": "2026-12-09",
+    "price": 1.1159,
+    "priceFebAvg": 1.0981
+   },
+   {
+    "date": "2026-12-10",
+    "price": 1.1165,
+    "priceFebAvg": 1.0987
+   },
+   {
+    "date": "2026-12-11",
+    "price": 1.117,
+    "priceFebAvg": 1.0992
+   },
+   {
+    "date": "2026-12-12",
+    "price": 1.1175,
+    "priceFebAvg": 1.0997
+   },
+   {
+    "date": "2026-12-13",
+    "price": 1.1181,
+    "priceFebAvg": 1.1002
+   },
+   {
+    "date": "2026-12-14",
+    "price": 1.1186,
+    "priceFebAvg": 1.1007
    }
   ]
  }

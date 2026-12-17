@@ -1,54 +1,54 @@
 {
  "stale": false,
  "brownUrl": "https://iranwarcost.watson.brown.edu/",
- "brownAsOf": "2026-12-09",
- "euAsOf": "2026-12-07",
- "eurPerUsd": 0.92989,
- "fxDate": "2026-12-14",
+ "brownAsOf": "2026-12-17",
+ "euAsOf": "2026-12-14",
+ "eurPerUsd": 0.93423,
+ "fxDate": "2026-12-16",
  "fxSource": "ECB euro reference rate",
  "us": {
-  "households": 130999977,
+  "households": 130998796,
   "fuels": {
    "petrol": {
-    "totalExtraCostUSD": 94630188383,
-    "totalSamePeriodUSD": 93996277854,
+    "totalExtraCostUSD": 95172067766,
+    "totalSamePeriodUSD": 94630188383,
     "warStartPriceUSDPerGallon": 2.982,
-    "currentPriceUSDPerGallon": 3.461,
-    "pctChange": 16.06,
-    "increaseEURPerLitre": 0.1177,
+    "currentPriceUSDPerGallon": 3.366,
+    "pctChange": 12.88,
+    "increaseEURPerLitre": 0.0948,
     "litresPerHouseholdPerYear": 3939
    },
    "diesel": {
-    "totalExtraCostUSD": 79903370898,
-    "totalSamePeriodUSD": 79241514557,
+    "totalExtraCostUSD": 80453470910,
+    "totalSamePeriodUSD": 79903370898,
     "warStartPriceUSDPerGallon": 3.67,
-    "currentPriceUSDPerGallon": 5.411,
-    "pctChange": 47.44,
-    "increaseEURPerLitre": 0.4277,
+    "currentPriceUSDPerGallon": 5.147,
+    "pctChange": 40.25,
+    "increaseEURPerLitre": 0.3645,
     "litresPerHouseholdPerYear": 1727
    }
   },
-  "totalExtraCostUSD": 174533559281,
-  "totalSamePeriodUSD": 173237792411,
-  "perHouseholdUSD": 1332.32,
-  "perHouseholdSamePeriodUSD": 1322.43,
-  "perHouseholdSamePeriodEUR": 1229.71
+  "totalExtraCostUSD": 175625538676,
+  "totalSamePeriodUSD": 174533559281,
+  "perHouseholdUSD": 1340.67,
+  "perHouseholdSamePeriodUSD": 1332.33,
+  "perHouseholdSamePeriodEUR": 1244.7
  },
  "eu": {
   "households": 203172300,
-  "totalExtraCostEUR": 87680140652,
+  "totalExtraCostEUR": 89310974289,
   "fuels": {
    "petrol": {
-    "pctChange": 7.15,
-    "increaseEURPerLitre": 0.117,
+    "pctChange": 6.12,
+    "increaseEURPerLitre": 0.1002,
     "litresPerHouseholdPerYear": 500
    },
    "diesel": {
-    "pctChange": 22.18,
-    "increaseEURPerLitre": 0.3537,
+    "pctChange": 19.25,
+    "increaseEURPerLitre": 0.3069,
     "litresPerHouseholdPerYear": 1157
    }
   },
-  "perHouseholdEUR": 431.56
+  "perHouseholdEUR": 439.58
  }
 }
